@@ -1,0 +1,41 @@
+Parameter,Value,Unit,Notes
+蒸发量 EvapRate,2000,kg/h,
+进料固体分数 wf,0.08,,小数 (0.08 = 8%)
+进料温度 Tf,75,℃,
+出料固体分数 wp,0.45,,
+进料密度 rho_feed,1000,kg/m3,
+进料比热 cp_feed,4.18,kJ/(kg·K),
+蒸发温度 Tb,98,℃,
+潜热 h_fg,2257,kJ/kg,
+蒸汽温度 Ts,120,℃,
+加热器传热系数 U_heater,1.5,kW/(m2·K),
+污垢/裕度系数 fouling_factor,1.10,,面积放大系数
+冷凝器传热系数 U_condenser,1.2,kW/(m2·K),
+管外径 Tube_OD,0.01905,m,19.05 mm
+管长 Tube_L,5.8,m,
+循环比 CR,4,,循环流量 / 进料流量
+分离器设计蒸汽速度 v_sep,1.0,m/s,
+分离器液相停留时间 tau,30,s,
+冷却水进温 Tin_cw,25,℃,
+冷却水出温 Tout_cw,35,℃,
+冷却水比热 cp_cw,4.18,kJ/(kg·K),
+冷却水密度 rho_cw,1000,kg/m3,
+泵效率 pump_eta,0.70,,
+循环泵扬程 H_circ,10,m,
+进料泵扬程 H_feed,20,m,
+出料泵扬程 H_prod,10,m,
+蒸汽比容 v_vapor,1.67,m3/kg,
+真空泵裕度 Vacuum_margin,1.3,,
+非凝气比例 NonCondensable_frac,0.05,,
+冷凝水罐停留时间（min）,10,min,
+管壁厚 tube_thickness,0.00165,m,
+动力粘度 mu,0.0008,Pa·s,
+管材导热 k_tube,16,W/m·K,
+管道粗糙度 eps,4.5E-5,m,
+管间距比 pitch_ratio,1.25,,pitch/OD
+排列方式 pitch_type,triangular,,triangular 或 square
+挡板切口 baffle_cut,0.25,,25%
+挡板间距 baffle_spacing,0.2,m,
+壳-束间隙 shell_clearance,0.10,m,
+壳侧经验系数 shell_k,0.12,,用于简化壳侧压降估算
+局部损失系数 K_total,2.0,,用于管程初估
